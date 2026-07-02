@@ -61,10 +61,10 @@ analysis = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/SES-imagotag"
-Repository = "https://github.com/yourusername/SES-imagotag.git"
-BugTracker = "https://github.com/yourusername/SES-imagotag/issues"
-Documentation = "https://yourusername.github.io/SES-imagotag/"
+Homepage = "https://github.com/Night-Traders-Dev/SES-imagotag"
+Repository = "https://github.com/Night-Traders-Dev/SES-imagotag.git"
+BugTracker = "https://github.com/Night-Traders-Dev/SES-imagotag/issues"
+Documentation = "https://night-traders-dev.github.io/SES-imagotag/"
 
 [project.scripts]
 ses-ble-scanner = "tools.ble_scanner:main"

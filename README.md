@@ -78,7 +78,7 @@ SES-imagotag/
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/SES-imagotag.git
+git clone https://github.com/Night-Traders-Dev/SES-imagotag.git
 cd SES-imagotag
 
 # Install Python dependencies
@@ -219,8 +219,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 Support
 
-- **Issues:** [GitHub Issues](https://github.com/yourusername/SES-imagotag/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/SES-imagotag/discussions)
+- **Issues:** [GitHub Issues](https://github.com/Night-Traders-Dev/SES-imagotag/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/Night-Traders-Dev/SES-imagotag/discussions)
 - **Documentation:** [docs/](docs/)
 
 ---
