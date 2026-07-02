@@ -1,0 +1,38 @@
+# Core Python dependencies
+bleak==0.22.1
+rich==13.7.0
+construct==2.10.68
+bitarray==2.9.2
+numpy==1.26.4
+Pillow==10.2.0
+click==8.1.7
+
+# Development dependencies
+black==24.3.0
+ruff==0.3.4
+mypy==1.8.0
+pytest==8.1.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-asyncio==0.23.4
+
+# Documentation
+sphinx==7.3.7
+sphinx-rtd-theme==2.0.0
+
+# Serial communication
+pyserial==3.5
+
+# Data analysis
+pandas==2.2.1
+scipy==1.12.0
+
+# Testing tools
+hypothesis==6.98.17
+
+# Platform specific
+pyusb==1.2.1
+
+# Data serialization
+msgpack==1.0.7
+cbor2==5.6.1
